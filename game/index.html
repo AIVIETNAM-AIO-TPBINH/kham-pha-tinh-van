@@ -1,0 +1,21 @@
+<!doctype html>
+<html lang="vi">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="description" content="Khám Phá Tinh Vân — trò chơi lái tàu không gian khám phá tinh vân, khảo sát hành tinh, quét dị thường, thu quặng và dữ liệu.">
+<title>Khám Phá Tinh Vân — Nebula Chart Expedition</title>
+<style>
+  html, body { margin: 0; height: 100%; overflow: hidden; background: #050914; user-select: none; -webkit-user-select: none; }
+  #game { position: fixed; inset: 0; width: 100%; height: 100%; display: block; touch-action: none; cursor: crosshair; }
+  #game:focus { outline: none; }
+  /* Read aloud, never shown: the status line screen readers announce. */
+  #status { position: absolute; width: 1px; height: 1px; overflow: hidden; clip-path: inset(50%); white-space: nowrap; }
+</style>
+</head>
+<body>
+<canvas id="game" tabindex="0" aria-label="Khám Phá Tinh Vân: lái tàu qua tinh vân, khảo sát hành tinh, quét dị thường, thu quặng và dữ liệu"></canvas>
+<p id="status" role="status" aria-live="polite"></p>
+<script type="module" src="./src/main.js"></script>
+</body>
+</html>
